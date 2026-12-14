@@ -10,7 +10,11 @@ organizations: []
 tags:
   - settlement
 date-created: 2026-11-16T09:55
-date-updated: 2026-11-22T17:25
+date-updated: 2026-12-02T10:21
+marker:
+  - coordinates: 2048, 4315
+    mapName: The Sialjn Territories of Fahliun
+    icon: lucide-building-2
 ---
 
 # Arth Anòn

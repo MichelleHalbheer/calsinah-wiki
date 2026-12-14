@@ -15,10 +15,10 @@ related_locations: []
 tags:
   - deity
 date-created: 2026-11-16T12:09
-date-updated: 2026-11-28T14:27
+date-updated: 2026-12-14T18:13
 ---
 
-![Ioun_battles_Tharizdun_-_Exandria_Intimate_History.png](https://static.wikitide.net/criticalrolewiki/2/21/Ioun_battles_Tharizdun_-_Exandria_Intimate_History.png)
+![Ioun_battles_Tharizdun](https://static.wikitide.net/criticalrolewiki/2/21/Ioun_battles_Tharizdun_-_Exandria_Intimate_History.png)
 
 # Ioun
 

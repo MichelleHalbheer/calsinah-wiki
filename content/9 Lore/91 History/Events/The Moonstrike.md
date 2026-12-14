@@ -17,12 +17,15 @@ related_locations:
   - "[[Hariosylth]]"
   - "[[Scar of Hariosylth]]"
   - "[[Mount Aossiin]]"
+aliases:
+  - the Moonstrike
+  - Moonstrike
 tags:
   - history
   - event
   - world-anvil-import
 date-created: 2026-11-16T12:09
-date-updated: 2026-11-17T19:03
+date-updated: 2026-12-09T22:38
 ---
 
 # The Moonstrike
