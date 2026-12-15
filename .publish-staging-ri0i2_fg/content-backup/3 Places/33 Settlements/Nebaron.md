@@ -15,9 +15,15 @@ organizations:
 tags:
   - settlement
 date-created: 2025-12-20T13:30
-date-updated: 2026-11-23T15:51
-cover: "[[City_Plan_Nebaron.jpg]]"
+date-updated: 2026-12-01T17:56
+banner:
+marker:
+  - coordinates: 2443, 1632
+    mapName: The Sialjn Territories of Fahliun
+    icon: lucide-building-2
 ---
+
+![[City_Plan_Nebaron.jpg|banner+tall|p+c]]
 
 # Nebaron
 
@@ -28,17 +34,17 @@ Apart from the importance of trade in Nebaron it is most well known for its acad
 
 ## Geography
 
-Nebaron is located on the coast of the [[Straight of Storms]] on the southwestern end of [[Fahliun]]. It is well connected by road and river to the various other cities in Fahliun. Due to it's location and it being the only larger city in the west of the country it also serves as an important portal to the western hinterlands and the tips of the Thunderpeaks.
+Nebaron is located on the coast of the [[Straight of Storms]] on the southwestern end of [[Fahliun]]. It is well connected by road and river to the various other cities in [[Fahliun]]. Due to it's location and it being the only larger city in the west of the country it also serves as an important portal to the western hinterlands and the tips of the Thunderpeaks.
 
 ## Government
 
 Nebaron is ruled by the Yesellejn family as [[Luminarch]]. Luminarch [[Lura Yeselljn]] is well liked by the city's population, though she often has to struggle with several powerful individuals and organizations with their own interests. Nebaron has been ruled by [[House Yeseljn]] since its founding, with them always ensuring the prosperity and safety of the people of Nebaron.
 
-Since [[The Resurgency]] Nebaron also serves as the seat of the [[Highbloom - Highblossom]] of [[Bravajl]], the westernmost region of Fahliun. The Highbloom has moved his seat to the outskirts of the city, from their former but now abandoned seat of [[House Trylian]] when the elves came back overground, building a quite substantial palace just outside the city walls.
+Since [[The Resurgency]] Nebaron also serves as the seat of the [[Highbloom - Highblossom]] of [[Bravajl]], the westernmost region of [[Fahliun]]. The Highbloom has moved his seat to the outskirts of the city, from their former but now abandoned seat of [[House Trylian]] when the elves came back overground, building a quite substantial palace just outside the city walls.
 
 ## Economy
 
-Nebaron is an important trade hub connecting Fahliun to the lands beyond the [[Thunderpeak Mountains]] and the elven and dwarven nations to the south on [[Ronash]]. Additionally, Nebaron is the gateway to the western hinterlands of Fahliun and the western end of the Thunderpeak mountains, making it an important trade post for any goods flowing in that way. A large part of the trades and income of the common people of Nebaron stem from this important role.
+Nebaron is an important trade hub connecting [[Fahliun]] to the lands beyond the [[Thunderpeak Mountains]] and the elven and dwarven nations to the south on [[Ronash]]. Additionally, Nebaron is the gateway to the western hinterlands of [[Fahliun]] and the western end of the Thunderpeak mountains, making it an important trade post for any goods flowing in that way. A large part of the trades and income of the common people of Nebaron stem from this important role.
 
 The [[Nebaron Academy of Sorcery]] serves as a second important pillar of Nebaron's economy, with arcane creations and tools making life simpler and being a major source of export.
 

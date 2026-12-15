@@ -14,9 +14,8 @@ related_locations:
 organizations: []
 tags:
   - region
-  - world-anvil-import
 date-created: 2026-11-16T09:54
-date-updated: 2026-11-22T16:34
+date-updated: 2026-12-11T14:14
 cover: "[[Map_Sialjn_parchment.jpg]]"
 ---
 

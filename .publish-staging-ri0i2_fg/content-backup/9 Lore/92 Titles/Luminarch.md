@@ -9,9 +9,8 @@ related_people:
   - "[[Lura Yeselljn]]"
 tags:
   - title
-  - world-anvil-import
 date-created: 2026-11-16T12:09
-date-updated: 2026-11-23T15:51
+date-updated: 2026-12-14T17:28
 ---
 
 # Luminarch
