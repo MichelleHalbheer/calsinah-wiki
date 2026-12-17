@@ -18,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-15T12:18
+date-updated: 2026-12-17T22:27
 ---
 
 &gt; [!infobox]+
@@ -87,11 +87,27 @@ The culture of [[Birs kolk Jshorn]] varies heavily between the cities and the tr
 
 ### Culture in the cities
 
-TODO
+The cities of [[Birs kolk Jshorn]] are wealthy trade cities due to their central location on the coast of [[Zeltara]] and the access to a wide range of natural resources in the hinterlands. The culture in these cities has therefore also evolved around the wealth of it's residents and the available resources. Both the [[Brilliant Waste]] and the sea yield many different and colorful dyes, which inform the local fashion and art. Especially clothing is generally worn in bright colors. The local fashion tends towards floor length gowns or robes with long sleeves for both male and female individuals. Males often wear their robes loose along the entire body with a cloth belt binding them together at the waist, whereas females tend tighter fitting bodices with wide flaring skirts. Some workers wear pants and a loose shirt instead, with the pants being wide and flaring again. Clothing of the richer and well to do population tends to be made of the readily available silk with intricate embroidery while less wealthy individuals will tend towards linen and woolen clothing.
+
+The wide array of dyes are also often worked into the local art, with richly colored, intricately woven rugs and wall hangings being a staple in the region.
+
+Perhaps the most striking and recognizable feature of the local culture is the way the Jshormi people denote their noble status and the importance of their family. Before the founding of the [[League of the White Cities]] the [[Arufru Dynasty]] had taken to getting their fingernails magically replaced with Opals cut so they would sparkle in every color of the rainbow. It is often speculated that this was done to represent the ten-pointed star that they wear on their dynasties blazon. As is often the case the local nobility began imitating the ruler and started wearing similar gemstone nails, though the use of Opal was quickly limited to the royal family. As it were, the other noble houses chose representations for their respective houses by the specific arrangement and types of gems their members would don. Historians presume that todays rigid and enforced order that established itself, where the number of nails replaced with a gemstone represents the rank or importance of a specific house evolved out of the sheer cost of getting gemnails cut and then paying an arcanist to perform the replacement.
+As with all such things, as the nobles increasingly took to wearing gemstone nails the wealthy and influential soon followed suit, though their practice of using glass nails instead of true gems was quickly stamped out and the [[Mistress of Coin]] was convinced to outlaw it outright. Today, the punishment for wearing a gemnail or a glass imitation if you are not of a noble house is set at getting the first phalanx of every offending finger cut off. This is also the origin of the phrase _Shortfinger_ which is used for a dubious or untrustworthy individual. As the wealthy still wanted to show their importance and closeness to the nobility they decided to circumvent the law and wear metal nails instead. As there is no enforcement on metal nails the number of nails and the materials are determined solely by wealth and aesthetics. Wealthier individuals like wearing gold, silver or on occasion platinum often with intricate engravings. Today, the practice has even arrived with workers, though they don't get their nails replaced or even glued on as it is very impractical for most handiwork to wear a metal nail. Therefore, they often use small rings with a nail-shaped piece on one side that they can put on and take off at short notice.
+As the [[League of the White Cities]] was formed and expanded the practice spread to the other cities and their nobility, though the metal nails have not been adopted quite as much in every city.
 
 ### Culture of the nomadic tribes
 
-TODO
+The nomadic tribes of the [[Brilliant Waste]] have a culture that in many ways diametrically opposes that of the cities. Where the cities are built on wealth and to a degree ostentation the tribes are faced with scarcity more than anything else. Food and especially water and shade are viewed as extraordinarily precious and importantly this also extends to the waters of life. Despite the tribes often fighting over food and water sources, pasture grounds and other necessities of life in such a harsh environment they still value the life of their enemies and most importantly non-combatants.
+
+Initially, most tribes started out consisting mostly of members of a single species, but over time the tribes mingled and interbred, resulting in today's communities being of a diverse mix of [[Humans]], [[Dragonborn]], [[Goliath]] and [[Orcs]] with some other species interspersed - [[Yuan-Ti]] especially prominent among them. As such, the different cultures of various groups also mixed over the years, resulting in some common ways of life with individual tribes having their own quirks. They especially share a common moral code - the [[Kab'Algan]] which tribes follow strictly. Members of the nomads who do not adhere to it are branded and ostracized from the tribes in most cases, spelling certain death in the desert. Tribes who break the moral code are often also cut off, making survival in a land so sparse incredibly difficult, making for a tightly knit community within the nomads that spreads the desert, beyond country borders.
+
+Their fashion is mostly informed by practicalities in the waste, usually wearing loose, thigh-length tunic with long sleeves paired wide pants both of which feature drawstrings or cords to tie them shut at the wrists and ankles. Shoes are often made of a soft, thin leather that allows for walking long distances with shafts reaching the lower calf to ensure sand does not get in them. To protect from the sun the people of the waist cover their heads with wraps of cloth which also feature a black vail of loosely woven fabric covering the eyes to protect them from the glare of the brilliant white sands. Head coverings are especially important for the pale-skinned [[Goliath]], with [[Humans]] also wearing them in most cases, whereas the thick, rough skin of the [[Orcs]] allows them to forgo for darker skinned individuals. [[Dragonborn]] usually choose to pass the headwraps as well, since their dragon scales are sufficient protection in most cases, though members of all species will cover their head fully, including a cover for mouth and nose whenever a storm starts drawing in. The outfits are completed by a wide leather belt fitted with various strapping points for wearing tools or supporting a heavy load through the hips. They are dyed different colors based on the occupation of an individual, instantly identifying combatants and non-combatants at a glance. The colors have evolved to be shared across tribes within the [[Brilliant Waste]], with some notable ones being:
+
+- Red: Warrior
+- Green: Healer
+- Light Blue: Caretaking Mothers or Women with Child
+- White: Children
+  Under the shared code of the tribes - the [[Kab'Algan]] - individuals wearing green, light-blue or white belts are considered non-combatants and may not be hurt under any circumstances. Conversely, such tribespeople are strictly barred from taking up arms. If a clan is defeated in battle, their combatants dead or captured, individuals in green, light blue or white are taken in by the victorious tribe and treated as if they had been members of said tribe all along.
 
 ### Culture in mixed settlements
 
@@ -109,6 +125,7 @@ TODO
   - Salt
 - Glass, especially colored glass, and (glazed) ceramics
 - Luxury pigments and dyes
+- Silk
 
 ## Religions
 

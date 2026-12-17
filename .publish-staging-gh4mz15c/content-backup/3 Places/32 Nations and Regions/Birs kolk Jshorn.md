@@ -3,6 +3,7 @@ publish: true
 type: region
 region_type: kingdom
 campaigns:
+  - Campaign 2
 parent_region:
   - "[[Zeltara]]"
 government: Crowned League
@@ -17,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-14T18:21
+date-updated: 2026-12-15T12:18
 ---
 
 &gt; [!infobox]+
@@ -30,7 +31,17 @@ date-updated: 2026-12-14T18:21
 &gt; | Common Species | [[Humans]], [[Dragonborn]], [[Goliath]], [[Orcs]]|
 &gt; | Demonym | Jshorman |
 &gt; | Government | Hereditary Crowned League with confirmation of the monarch by the [[Chamber of the White]]|
-&gt; | Population |  |
+&gt; ###### Population
+&gt; -  Total population: ~3'500'000
+&gt; - 71.5% [[Human]]
+&gt; - 19.0% [[Dragonborn]]
+&gt; 	- 40.0% Brass [[Dragonborn]]
+&gt; 	- 35.2% Bronze Dragonborn
+&gt; 	- 19.8% Blue Dragonborn
+&gt; 	- 5.0% Other Colors
+&gt; - 3.7% [[Goliath]]
+&gt; - 3.7% [[Orc]]
+&gt; - 2.1% Various other species
 
 # Birs kolk Jshorn
 
@@ -64,9 +75,15 @@ As the league is essentially a union of independent regional and city states the
 
 In the local culture women are generally viewed as the more reasonable and more thought-through leaders and traders, which is why leadership of state and trade generally falls under the dominion of women. Males are usually responsible for industry, heavy work and military, though supreme command remains with females. This is the case for both the sedentary population and the nomadic tribes. Therefore, the heads of government of the cities are exclusively female in all cities. In the nomadic tribes the military caste usually takes precedent over the household, which is why in most tribes the leader is male.
 
+## Demographics
+
+[[Birs kolk Jshorn]] is very sparsely populated overall with most of it's population concentrated along a strip of fertile land along the coast, with most of the rest of the population along the few inland rivers and lakes. About 75% of the total population lives along the coast in only about 15% of the controlled land area of the league. The population density along the coast sits at around 14 inhabitants per square kilometre but drops to about 1.4 inhabitants per square kilometre inland, with the whole country having just under 5 inhabitants per square kilometre.
+
+The distribution of species in [[Birs kolk Jshorn]] varies heavily based on which part of the country the population is located in.
+
 ## Culture
 
-The culture of [[Birs kolk Jshorn]] varies heavily between the cities and the tribes in the [[Brilliant Waste]]. While most cities are quite rich from trade with the natural resources they have access to resources in the waste are scarce and a lot of the culture is centered around survival and the practicalities of dealing with life in a shining white desert. This also leads to an interesting mix between the two very different cultures in the desert cities.
+The culture of [[Birs kolk Jshorn]] varies heavily between the cities and the tribes in the [[Brilliant Waste]]. While most cities are quite rich from trade with the natural resources they have access to resources in the waste are scarce and a lot of the culture is centred around survival and the practicalities of dealing with life in a shining white desert. This also leads to an interesting mix between the two very different cultures in the desert cities.
 
 ### Culture in the cities
 
@@ -106,3 +123,7 @@ Most common deities
 ## Organizations
 
 ## Threats
+
+## Session Appearances
+
+-
