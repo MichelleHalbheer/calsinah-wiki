@@ -18,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-18T17:48
+date-updated: 2026-12-19T13:39
 ---
 
 &gt; [!infobox]+
@@ -112,6 +112,8 @@ Their fashion is mostly informed by practicalities in the waste, usually wearing
   Under the shared code of the tribes - the [[Kab'Algan]] - individuals wearing green, light-blue or white belts are considered non-combatants and may not be hurt under any circumstances. Conversely, such tribespeople are strictly barred from taking up arms. If a clan is defeated in battle, their combatants dead or captured, individuals in green, light blue or white are taken in by the victorious tribe and treated as if they had been members of said tribe all along.
 
 As the veil obscures ones eyes in most cases, showing your eyes and making eye contact is seen as a symbol of trust and even intimacy in some cases.
+
+Given the
 
 ### Culture in mixed settlements
 

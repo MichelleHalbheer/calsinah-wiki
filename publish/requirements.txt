@@ -1,2 +1,4 @@
 pyyaml
 tqdm
+beautifulsoup4
+requests

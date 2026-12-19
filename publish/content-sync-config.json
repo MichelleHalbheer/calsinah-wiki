@@ -1,6 +1,13 @@
 {
   "vault": "Calsinah DM",
-  "include": ["0 Wiki", "2 People", "3 Places", "4 Organizations", "9 Lore"],
+  "include": [
+    "0 Wiki",
+    "2 People",
+    "3 Places",
+    "4 Organizations",
+    "8 Player Information",
+    "9 Lore"
+  ],
   "blocked_phrases": [],
   "attachment_extensions": [
     ".png",
