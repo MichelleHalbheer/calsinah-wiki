@@ -15,13 +15,15 @@ organizations: []
 tags:
   - region
 date-created: 2026-11-22T15:57
-date-updated: 2026-11-22T18:08
+date-updated: 2026-12-11T14:23
 cover: "[[Fahliun_CoA.png]]"
+aliases:
+  - Fahliri
 ---
 
 # Fahliun
 
-Fahliun is a nation in the south of the continent of [[Niorom]]. It was formed out of the elven [[Sialjn Regency]] above ground, and the dwarven [[Kingdom of Frakrum]], below the [[Thunderpeak Mountains]], during [[The Age of Darkness]]. Today, it is ruled jointly by both races and the system established while the elves were below the surface held even after they returned to the surface, though the two species and territories became for more on par with each other after [[The Resurgency]].
+Fahliun is a nation in the south of the continent of [[Niorom]]. It was formed out of the elven [[Sialjn Regency]] above ground, and the dwarven [[Kingdom of Frakrum]], below the [[Thunderpeak Mountains]], during [[The Age of Darkness]]. Today, it is ruled jointly by both races and the system established while the elves were below the surface held even after they returned to the surface, though the two species and territories became far more on par with each other after [[The Resurgency]].
 
 ## Geography
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-type: "person"
+type: person
 status: ally
 factions: []
 related_locations: []
@@ -13,6 +13,8 @@ first_appearance:
 last_appearance:
 tags:
   - person
+date-created: 2026-11-14T14:13
+date-updated: 2026-12-18T17:00
 ---
 
 # Tester McTextface

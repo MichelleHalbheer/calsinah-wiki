@@ -1,6 +1,6 @@
 ---
 publish: true
-type: "person"
+type: person
 status: ally
 factions:
   - "[[Nebaron Temple of Virellaihn]]"
@@ -17,6 +17,8 @@ first_appearance: "[[Session 7 - Return to Nebaron]]"
 last_appearance: "[[Session 7 - Return to Nebaron]]"
 tags:
   - person
+date-created: 2026-01-18T15:05
+date-updated: 2026-12-18T16:47
 ---
 
 # Aelion
