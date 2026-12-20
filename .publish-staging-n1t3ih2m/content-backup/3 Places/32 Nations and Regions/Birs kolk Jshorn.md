@@ -18,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-17T22:27
+date-updated: 2026-12-18T17:48
 ---
 
 &gt; [!infobox]+
@@ -95,6 +95,8 @@ Perhaps the most striking and recognizable feature of the local culture is the w
 As with all such things, as the nobles increasingly took to wearing gemstone nails the wealthy and influential soon followed suit, though their practice of using glass nails instead of true gems was quickly stamped out and the [[Mistress of Coin]] was convinced to outlaw it outright. Today, the punishment for wearing a gemnail or a glass imitation if you are not of a noble house is set at getting the first phalanx of every offending finger cut off. This is also the origin of the phrase _Shortfinger_ which is used for a dubious or untrustworthy individual. As the wealthy still wanted to show their importance and closeness to the nobility they decided to circumvent the law and wear metal nails instead. As there is no enforcement on metal nails the number of nails and the materials are determined solely by wealth and aesthetics. Wealthier individuals like wearing gold, silver or on occasion platinum often with intricate engravings. Today, the practice has even arrived with workers, though they don't get their nails replaced or even glued on as it is very impractical for most handiwork to wear a metal nail. Therefore, they often use small rings with a nail-shaped piece on one side that they can put on and take off at short notice.
 As the [[League of the White Cities]] was formed and expanded the practice spread to the other cities and their nobility, though the metal nails have not been adopted quite as much in every city.
 
+Given the importance of the gemnails in the order of society in the Jshormi cities it is considered very rude to have ones hands gloved, covered or obscured during a conversation or negotiation. It is still commonplace to wear gloves while travelling or doing hard labour, though.
+
 ### Culture of the nomadic tribes
 
 The nomadic tribes of the [[Brilliant Waste]] have a culture that in many ways diametrically opposes that of the cities. Where the cities are built on wealth and to a degree ostentation the tribes are faced with scarcity more than anything else. Food and especially water and shade are viewed as extraordinarily precious and importantly this also extends to the waters of life. Despite the tribes often fighting over food and water sources, pasture grounds and other necessities of life in such a harsh environment they still value the life of their enemies and most importantly non-combatants.
@@ -108,6 +110,8 @@ Their fashion is mostly informed by practicalities in the waste, usually wearing
 - Light Blue: Caretaking Mothers or Women with Child
 - White: Children
   Under the shared code of the tribes - the [[Kab'Algan]] - individuals wearing green, light-blue or white belts are considered non-combatants and may not be hurt under any circumstances. Conversely, such tribespeople are strictly barred from taking up arms. If a clan is defeated in battle, their combatants dead or captured, individuals in green, light blue or white are taken in by the victorious tribe and treated as if they had been members of said tribe all along.
+
+As the veil obscures ones eyes in most cases, showing your eyes and making eye contact is seen as a symbol of trust and even intimacy in some cases.
 
 ### Culture in mixed settlements
 
