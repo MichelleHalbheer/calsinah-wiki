@@ -18,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-19T13:39
+date-updated: 2026-12-19T15:08
 ---
 
 &gt; [!infobox]+
@@ -97,6 +97,8 @@ As the [[League of the White Cities]] was formed and expanded the practice sprea
 
 Given the importance of the gemnails in the order of society in the Jshormi cities it is considered very rude to have ones hands gloved, covered or obscured during a conversation or negotiation. It is still commonplace to wear gloves while travelling or doing hard labour, though.
 
+Gemnails are earned when an individual starts taking up adult responsibilities and passes from childhood into adulthood. Getting ones gemnails - or metallic nails for nonnoble individuals - is seen as a rite of passage for an adolescent and one of the most important steps in ones life.
+
 ### Culture of the nomadic tribes
 
 The nomadic tribes of the [[Brilliant Waste]] have a culture that in many ways diametrically opposes that of the cities. Where the cities are built on wealth and to a degree ostentation the tribes are faced with scarcity more than anything else. Food and especially water and shade are viewed as extraordinarily precious and importantly this also extends to the waters of life. Despite the tribes often fighting over food and water sources, pasture grounds and other necessities of life in such a harsh environment they still value the life of their enemies and most importantly non-combatants.
@@ -113,11 +115,11 @@ Their fashion is mostly informed by practicalities in the waste, usually wearing
 
 As the veil obscures ones eyes in most cases, showing your eyes and making eye contact is seen as a symbol of trust and even intimacy in some cases.
 
-Given the
+Given the nomadic nature of the tribes few individuals own much and conversely the little they do own is of high value to them. But on reaching adulthood each individual is tasked with creating their Soulheart, an object always worn on a chain around the neck, that is their most important possession. Taking a Soulheart from another person is seen as murdering them, while touching it without permission is one of the biggest offences one can commit against another person. A Soulheart can in principle take many shapes, with the traditions varying from tribe to tribe. Some tribes ask their young to shape a Soulheart out of a stone or other natural material, others require them to slay certain creatures and take certain parts of their bodies for a Soulheart.
 
 ### Culture in mixed settlements
 
-TODO
+In
 
 ## Economy
 
