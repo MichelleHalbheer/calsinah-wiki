@@ -34,7 +34,7 @@ Zeltara has taken a central role in [[Calsinah]]'s history several times, but mo
 - [[Jlclehrst]]
 - [[Etazem]]
 
-## Flora &amp; Fauna
+## Flora & Fauna
 
 ## Inhabitants
 

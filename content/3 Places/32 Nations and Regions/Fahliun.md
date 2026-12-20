@@ -92,20 +92,20 @@ GB(Gladebloom - Gladeblossom)
 PB(Petalbloom - Petalblossom)
 
 %% CHART %%
-G --&gt; Triumvirate
-	Triumvirate --&gt; Prime
-		Prime --&gt; FR
-			FR --&gt; LU
-			FR --&gt; HB
-				HB --&gt; DL
-					DL --&gt; GB
-						GB --&gt; PB
-		Prime --&gt; SKQ
-			SKQ --&gt; HT
-			SKQ --&gt; GM
-G --&gt; Council
-	Council --&gt; HC
-	Council --&gt; CM
+G --> Triumvirate
+	Triumvirate --> Prime
+		Prime --> FR
+			FR --> LU
+			FR --> HB
+				HB --> DL
+					DL --> GB
+						GB --> PB
+		Prime --> SKQ
+			SKQ --> HT
+			SKQ --> GM
+G --> Council
+	Council --> HC
+	Council --> CM
 
 %% INTERNAL LINKING
 class Prime internal-link
