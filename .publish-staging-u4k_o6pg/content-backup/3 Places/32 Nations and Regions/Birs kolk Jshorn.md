@@ -18,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-18T17:48
+date-updated: 2026-12-20T18:23
 ---
 
 &gt; [!infobox]+
@@ -97,6 +97,8 @@ As the [[League of the White Cities]] was formed and expanded the practice sprea
 
 Given the importance of the gemnails in the order of society in the Jshormi cities it is considered very rude to have ones hands gloved, covered or obscured during a conversation or negotiation. It is still commonplace to wear gloves while travelling or doing hard labour, though.
 
+Gemnails are earned when an individual starts taking up adult responsibilities and passes from childhood into adulthood. Getting ones gemnails - or metallic nails for nonnoble individuals - is seen as a rite of passage for an adolescent and one of the most important steps in ones life.
+
 ### Culture of the nomadic tribes
 
 The nomadic tribes of the [[Brilliant Waste]] have a culture that in many ways diametrically opposes that of the cities. Where the cities are built on wealth and to a degree ostentation the tribes are faced with scarcity more than anything else. Food and especially water and shade are viewed as extraordinarily precious and importantly this also extends to the waters of life. Despite the tribes often fighting over food and water sources, pasture grounds and other necessities of life in such a harsh environment they still value the life of their enemies and most importantly non-combatants.
@@ -113,9 +115,15 @@ Their fashion is mostly informed by practicalities in the waste, usually wearing
 
 As the veil obscures ones eyes in most cases, showing your eyes and making eye contact is seen as a symbol of trust and even intimacy in some cases.
 
+Given the nomadic nature of the tribes few individuals own much and conversely the little they do own is of high value to them. But on reaching adulthood each individual is tasked with creating their Soulheart, an object always worn on a chain around the neck, that is their most important possession. Taking a Soulheart from another person is seen as murdering them, while touching it without permission is one of the biggest offences one can commit against another person. A Soulheart can in principle take many shapes, with the traditions varying from tribe to tribe. Some tribes ask their young to shape a Soulheart out of a stone or other natural material, others require them to slay certain creatures and take certain parts of their bodies for a Soulheart.
+
 ### Culture in mixed settlements
 
-TODO
+In mixed settlements, especially the larger desert cities of [[Tar'Imek]] and [[Trem Bir Lirag]], the two very distinct cultures of the coastal cities and the nomadic tribes clash, making for a unique people. While [[Tar'Imek]] was settled by explorers from [[Kaz'Ashar]] but later conquered by some desert tribes [[Trem Bir Lirag]] was settled by one of the bigger nomadic tribes soon after [[The Resurgency]]. [[Tar'Imek]] is therefore more strongly influenced by the coastal culture, while [[Trem Bir Lirag]] only started adopting some parts of it more recently after joining the league.
+
+The local fashion of the mixed settlements is influenced by the coastal fashion insofar as clothes tend to be very colourful, at the least for wealthier individuals. Lower class people still tend towards the more practical and cheaper light beige worn in the desert. Clothing. even for more well to do individuals tends to be more loosely cut than in coastal cities, with many also favouring pants over robes in keeping with the desert style. Many also still keep the traditional belts and often the meaning of their colours, though in most cases they are not made for usability but rather style. The veils and often headwraps to go along with them have also stayed as staples of clothing in the desert cities, but as with many of the other things they have been adapted more as accessories of style, with them often being worn in colours matching with the outfit.
+
+The gemnails as symbols for nobility have also taken in desert settlements, with it being essential to being recognized for ones status, especially when interacting with the coastal cities. The same goes for merchants, where on the coast the metal nails are an important piece to showcase ones wealth and influence, though individuals trading into the desert often use removable metal nails rather than getting them magically replaced. Metal nails tend to get uncomfortably hot in the harsh sun of the [[Brilliant Waste]] quickly, which is why most people do not wear them on the regular, with the few individuals needing to display their status using press-on-nails or nail rings when necessary. In the common populace though, metal nails are often quite frowned upon and seen as ostentation.
 
 ## Economy
 

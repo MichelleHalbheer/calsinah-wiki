@@ -3,7 +3,7 @@ publish: true
 type: person
 status: ally
 factions:
-  - "[[Konturei des runden Mondes Goram &amp; ko. KG]]"
+  - "[[Konturei des runden Mondes Goram & ko. KG]]"
 related_locations:
   - "[[Nebaron]]"
 species: Elf
