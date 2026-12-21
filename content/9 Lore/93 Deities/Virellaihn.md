@@ -114,31 +114,31 @@ SW(Sacral Wing)
 MilW(Military Wing)
 
 %% HIERARCHY %%
-MFF --&gt; SW
-	SW --&gt; GPMF
-	GPMF --&gt; PL
-		PL --&gt; Priests
-			Priests --&gt;EM
-			EM --&gt; MK
-				MK --&gt; CK
-					CK --&gt; C
-			EM --&gt; VP
-		PL --&gt; Clerics
-			Clerics --&gt; MG
-			MG --&gt; MS
-				MS --&gt; CS
-MFF --&gt; MilW
-	MilW --&gt; GPV
-	GPV --&gt; HF
-		HF --&gt; FC
-			FC --&gt; GF
-			FC --&gt; MF
-				GF --&gt; YF
-				MF --&gt; YF
-			FC --&gt; MW
-				MW --&gt; YF
+MFF --> SW
+	SW --> GPMF
+	GPMF --> PL
+		PL --> Priests
+			Priests -->EM
+			EM --> MK
+				MK --> CK
+					CK --> C
+			EM --> VP
+		PL --> Clerics
+			Clerics --> MG
+			MG --> MS
+				MS --> CS
+MFF --> MilW
+	MilW --> GPV
+	GPV --> HF
+		HF --> FC
+			FC --> GF
+			FC --> MF
+				GF --> YF
+				MF --> YF
+			FC --> MW
+				MW --> YF
 
-					YF --&gt; C
+					YF --> C
 
 %% LINKING %%
 class MFF internal-link

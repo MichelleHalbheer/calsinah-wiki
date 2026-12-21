@@ -29,7 +29,7 @@ date-updated: 2026-12-18T16:47
 
 - Verbleib nach seiner Pensionierung im Tempel und ist beliebt bei den höheren Rängen der Klerik. Er disktuiert sehr gerne mit Noviz*innen über die theologischen Einzelheiten und ist daher bei den meisten Noviz*innen sehr unbeliebt.
 
-### Voice &amp; Roleplaying Notes
+### Voice & Roleplaying Notes
 
 - Accent:
 - Speech Pattern:

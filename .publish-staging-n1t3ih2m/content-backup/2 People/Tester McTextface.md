@@ -27,7 +27,7 @@ Describe physical appearance, clothing, posture, voice and notable features.
 
 Describe mannerisms, goals, fears, ideals and quirks.
 
-### Voice &amp; Roleplaying Notes
+### Voice & Roleplaying Notes
 
 - Accent:
 - Speech Pattern:

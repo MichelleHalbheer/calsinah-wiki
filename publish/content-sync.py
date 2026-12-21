@@ -365,6 +365,8 @@ def render_dynamic_blocks(
                 note_path=note_path
             )
 
+            rendered_html = strip_links_inside_cards(rendered_html)
+
             replacement = (
                 "<!-- ORIGINAL BLOCK\n"
                 + original_block
@@ -393,7 +395,6 @@ def render_dynamic_blocks(
     )
 
     html = "".join(parts)
-    html = strip_links_inside_cards(html)
 
     return html, used_plugins
 
