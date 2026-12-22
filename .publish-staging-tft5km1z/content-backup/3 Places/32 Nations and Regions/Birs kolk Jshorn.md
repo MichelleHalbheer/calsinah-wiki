@@ -21,27 +21,33 @@ date-created: 2026-12-02T13:27
 date-updated: 2026-12-20T18:23
 ---
 
-&gt; [!infobox]+
-&gt; # Birs kolk Jshorn
-&gt; ![[landscape-placeholder.svg|cover hsmall]]
-&gt; ###### Stats
-&gt; | |  |
-&gt; | --- | --- |
-&gt; | Capital | [[Tar'Jshorn]] |
-&gt; | Common Species | [[Humans]], [[Dragonborn]], [[Goliath]], [[Orcs]]|
-&gt; | Demonym | Jshorman |
-&gt; | Government | Hereditary Crowned League with confirmation of the monarch by the [[Chamber of the White]]|
-&gt; ###### Population
-&gt; -  Total population: ~3'500'000
-&gt; - 71.5% [[Human]]
-&gt; - 19.0% [[Dragonborn]]
-&gt; 	- 40.0% Brass [[Dragonborn]]
-&gt; 	- 35.2% Bronze Dragonborn
-&gt; 	- 19.8% Blue Dragonborn
-&gt; 	- 5.0% Other Colors
-&gt; - 3.7% [[Goliath]]
-&gt; - 3.7% [[Orc]]
-&gt; - 2.1% Various other species
+> [!infobox]+
+>
+> # Birs kolk Jshorn
+>
+> ![[landscape-placeholder.svg|cover hsmall]]
+>
+> ###### Stats
+>
+> |                |                                                                                            |
+> | -------------- | ------------------------------------------------------------------------------------------ |
+> | Capital        | [[Tar'Jshorn]]                                                                             |
+> | Common Species | [[Humans]], [[Dragonborn]], [[Goliath]], [[Orcs]]                                          |
+> | Demonym        | Jshorman                                                                                   |
+> | Government     | Hereditary Crowned League with confirmation of the monarch by the [[Chamber of the White]] |
+>
+> ###### Population
+>
+> - Total population: ~3'500'000
+> - 71.5% [[Human]]
+> - 19.0% [[Dragonborn]]
+>   - 40.0% Brass [[Dragonborn]]
+>   - 35.2% Bronze Dragonborn
+>   - 19.8% Blue Dragonborn
+>   - 5.0% Other Colors
+> - 3.7% [[Goliath]]
+> - 3.7% [[Orc]]
+> - 2.1% Various other species
 
 # Birs kolk Jshorn
 

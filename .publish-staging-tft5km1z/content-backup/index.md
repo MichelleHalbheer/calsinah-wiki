@@ -8,7 +8,7 @@ date-created: 2026-11-12T22:00
 date-updated: 2026-11-28T15:18
 ---
 
-Welcome to the wiki of Calsinah, my high fantasy world and Dungeons &amp; Dragons campaign setting. On this site all relevant and public information is compiled in one place, so it serves as a reference for both you and me when playing at my table. Feel free to use the wiki at any point to refer to information that might be relevant to you.
+Welcome to the wiki of Calsinah, my high fantasy world and Dungeons & Dragons campaign setting. On this site all relevant and public information is compiled in one place, so it serves as a reference for both you and me when playing at my table. Feel free to use the wiki at any point to refer to information that might be relevant to you.
 
 Please keep in mind that not everything you as a player can learn on here is also known by your character at the table. Make sure to distinguish between what you know and what your character knows to avoid metagaming.
 

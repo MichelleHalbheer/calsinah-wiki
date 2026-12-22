@@ -15,7 +15,7 @@ organizations: []
 tags:
   - region
 date-created: 2026-11-22T15:57
-date-updated: 2026-12-11T14:23
+date-updated: 2026-12-21T11:57
 cover: "[[Fahliun_CoA.png]]"
 aliases:
   - Fahliri
@@ -29,8 +29,9 @@ Fahliun is a nation in the south of the continent of [[Niorom]]. It was formed o
 
 The Fahliuni nation consists of two large territories. Firstly, they control most of the
 [[Thunderpeak Mountains]], due to the extent of the former dwarven [[Kingdom of Frakrum]]. Secondly, the entire area south of the Thunderpeaks, which is the territory of the former elven [[Regency of Sialjn]], is controlled by Fahliun. Both are ancestral lands of the two respective races, though other races have always been common, especially among the elves.
+![[Sialjn_Map.base]]
 
-## Settlements
+### Settlements
 
 - [[Kelebarath]]
 - [[Khazazul]]

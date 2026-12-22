@@ -38,7 +38,7 @@ Niorom's history is long and convoluted, having been home to some of the greates
 - [[Sarohn]]
 - [[Calavorn]]
 
-## Flora &amp; Fauna
+## Flora & Fauna
 
 ## Inhabitants
 
