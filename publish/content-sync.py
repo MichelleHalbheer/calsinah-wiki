@@ -263,43 +263,35 @@ def include_stylesheets(
         repo_root: Path = None
     ) -> str:
 
-    for plugin in used_plugins:
+    quartz_styles_path = repo_root.joinpath("quartz", "styles")
+    obsidian_plugins_scss = quartz_styles_path.joinpath("obsidian-styles.scss")
+
+    sections = ['@use "sass:map";']
+
+    for plugin in sorted(p for p in used_plugins if p):
         plugin_path = vault_path.joinpath(".obsidian", "plugins", plugin)
         css_path = plugin_path.joinpath("styles.css")
 
-        quartz_styles_path = repo_root.joinpath("quartz", "styles")
-        obsidian_plugins_scss = quartz_styles_path.joinpath(f"obsidian-styles.scss")
-
-        if not obsidian_plugins_scss.exists():
-            obsidian_plugins_scss.touch()
-            obsidian_plugins_scss.write_text(
-                f'@use "sass:map";',
-                encoding="utf-8"
-            )
-
         if css_path.exists():
             content = copy_stylesheet(css_path)
+            sections.append(f"/* ===== {plugin} ===== */\n\n{content}")
 
-            obsidian_plugin_content = obsidian_plugins_scss.read_text(encoding="utf-8")
+    obsidian_plugins_scss.write_text(
+        "\n\n".join(sections) + "\n",
+        encoding="utf-8"
+    )
 
-            obsidian_plugins_scss.write_text(
-                obsidian_plugin_content + "\n\n"
-                +f"/* ===== {plugin}  */\n\n" + content,
+    custom_scss = quartz_styles_path.joinpath("custom.scss")
+
+    if custom_scss.exists():
+        custom_scss_content = custom_scss.read_text(encoding="utf-8")
+        import_line = '@use "./obsidian-styles.scss" as *;'
+
+        if import_line not in custom_scss_content:
+            custom_scss.write_text(
+                import_line + "\n" + custom_scss_content.rstrip() + "\n",
                 encoding="utf-8"
             )
-
-        custom_scss = quartz_styles_path.joinpath("custom.scss")
-
-        if custom_scss.exists():
-            custom_scss_content = custom_scss.read_text(encoding="utf-8")
-
-            import_line = f'@use "./obsidian-styles.scss" as *;'
-
-            if import_line not in custom_scss_content:
-                custom_scss.write_text(
-                    import_line + "\n" + custom_scss_content.rstrip(),
-                    encoding="utf-8"
-                )
 
 def strip_links_inside_cards(html: str) -> str:
     soup = BeautifulSoup(html, "html.parser")
