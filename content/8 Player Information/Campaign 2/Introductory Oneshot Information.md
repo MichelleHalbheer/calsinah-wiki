@@ -1,7 +1,7 @@
 ---
 publish: true
 date-created: 2026-12-22T21:42
-date-updated: 2026-12-23T17:08
+date-updated: 2026-12-23T21:44
 ---
 
 # Introductory Oneshot Information
@@ -16,12 +16,15 @@ I have summarized the most important things to do for you. Please complete all s
 - [ ] Read the rest of this document carefully.
 - [ ] Send me a PM with what class and species you would like to play.
 - [ ] Create a D&D Beyond account or tell me you are not yet willing to do so.
+  - [ ] Join the D&D Beyond Campaign by clicking on the following link and claiming your character https://www.dndbeyond.com/campaigns/join/83804982547028101
 
 Please always feel free to contact me with any questions you might have.
 
 ## Safety Tools
 
 Please be sure to read through the [[Safety Tools]] document carefully before the session and fill out the questionnaire you were sent as soon as possible so I can prepare the session accordingly. I expect you to be familiar with the [[Safety Tools]] and respect them at all times.
+
+For this campaign the questionnaire can be found at [Lines and Veils Questionnaire Intro Oneshot 24.01.2027](https://forms.cloud.microsoft/e/aJda8g2qYs)
 
 ## A Quick Introduction to D&D
 
@@ -71,11 +74,14 @@ I tend to play mostly story-driven heroic campaigns in a high fantasy setting, w
 Your character has a whole host of customization options. Importantly, at my table flavour is free. Your character can be almost anything you want them to be and we adapt what is given by the rules accordingly. You will get a lot more information on this once you decide to join a campaign.
 The most important choices for character creation before the Introductory Oneshot are Class and Species. If you do not ask me specifically to create your own character from scratch or to do character creation with you I will create a solid character based on your choices and send it to you as soon as possible. Please PM me with what class you would like to play for the Oneshot. This can either be what speaks to you in the moment, what you have always wanted to try or what you would like to test before commiting for a long term campaign. For the campaign you will also have access to a lot more options of species.
 
+What I would like you to do in any case is think of an appropriate name for your character. If you are struggling with this and need inspiration there are several options for coming up with them. One option is hitting 3 to 6 random characters on your keyboard and then filling in some characters (vowels usually) to make the name pronounceable. Another option is drawing inspiration from pop culture or your favorite book. Otherwise I suggest using [Roll for Fantasy](https://rollforfantasy.com/), where you can randomly generate names that feel like your characters species and then modify it if you want to.
+
 **Important:** We will be playing through [D&D Beyond](www.dndbeyond.com), an online services for managing your characters and generally (almost) all things D&D. This requires you to create an account. If you do not wish to create an account before the Oneshot let me know and you can have your character sheet on paper, though I highly recommend using D&D Beyond. For the campaign having an account on D&D Beyond will be a requirement. Please create your D&D Beyond Account a week ahead of the session at the latest to ensure a smooth experience for everyone on game day.
+Once you have created you account please join the campaign on D&D Beyond by clicking on the following link: https://www.dndbeyond.com/campaigns/join/83804982547028101 You will be prompted to choose a character to join with. I have created an unassigned character for each of you. You can edit your character yourself if you want to create your own or you can leave it as is and I will build the suggestion into it for you.
 
 ### Classes
 
-D&D features 13 basic classes to choose from, each with their own specialities. The difficulties below are there to give you a feel for how complex a class might be to play. This does not mean I do not think you should play a high difficulty class as a first time player if that is what you want, quite the opposite. Choose a class you will enjoy playing. But bear in mind that playing something with a higher difficulty rating might require a bit more preparation on your part before the session. Also you might need to stay aware of more complex things while playing.
+D&D features 13 basic classes to choose from, each with their own specialties. The difficulties below are there to give you a feel for how complex a class might be to play. This does not mean I do not think you should play a high difficulty class as a first time player if that is what you want, quite the opposite. Choose a class you will enjoy playing. But bear in mind that playing something with a higher difficulty rating might require a bit more preparation on your part before the session. Also you might need to stay aware of more complex things while playing.
 
 #### Artificer
 
@@ -240,3 +246,7 @@ Orcs are, on average, tall and broad. They have gray skin, ears that are sharply
 Tieflings are either born in the Lower Planes or have fiendish ancestors who originated there. A tiefling (pronounced TEE-fling) is linked by blood to a devil, a demon, or some other Fiend. This connection to the Lower Planes is the tiefling’s fiendish legacy, which comes with the promise of power yet has no effect on the tiefling’s moral outlook.
 
 A tiefling chooses whether to embrace or lament their fiendish legacy.
+
+## Further Reading
+
+In case you are like me and want to know absolutely everything you can always start reading into the D&D rules to get a better grasp on the game. Once you have joined the campaign on D&D Beyond you have access to all content I own. I recommend starting with the Players Handbook, as that is the entry point to D&D rules.

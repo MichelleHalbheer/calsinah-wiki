@@ -1,7 +1,7 @@
 ---
 publish: true
 date-created: 2026-12-22T21:45
-date-updated: 2026-12-22T22:14
+date-updated: 2026-12-23T21:34
 ---
 
 # Safety Tools
@@ -23,6 +23,8 @@ The aforementioned questionnaire never gets shared with anyone other than myself
 Lines and Veils is an ever evolving tool. If at any point during our game together your lines or veils shift please go ahead and update me on any changes so I can ensure the game stays comfortable for you at all times.
 
 I will share a list of all topics that have been marked as _lines_, _veils_ or _ask_ with all players so they can be avoided by everyone, but there will not be any mention of which player picked which topic.
+
+At my table sexual violence is never explicitly described, but it might be hinted at, implied or mentioned. If it concerns children it is no acceptable under any circumstances and will never come up at my table.
 
 ## X-Card
 
