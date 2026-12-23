@@ -18,7 +18,7 @@ aliases:
   - Jshorman
   - Jshorn
 date-created: 2026-12-02T13:27
-date-updated: 2026-12-19T15:08
+date-updated: 2026-12-20T18:23
 ---
 
 > [!infobox]+
@@ -125,7 +125,11 @@ Given the nomadic nature of the tribes few individuals own much and conversely t
 
 ### Culture in mixed settlements
 
-In
+In mixed settlements, especially the larger desert cities of [[Tar'Imek]] and [[Trem Bir Lirag]], the two very distinct cultures of the coastal cities and the nomadic tribes clash, making for a unique people. While [[Tar'Imek]] was settled by explorers from [[Kaz'Ashar]] but later conquered by some desert tribes [[Trem Bir Lirag]] was settled by one of the bigger nomadic tribes soon after [[The Resurgency]]. [[Tar'Imek]] is therefore more strongly influenced by the coastal culture, while [[Trem Bir Lirag]] only started adopting some parts of it more recently after joining the league.
+
+The local fashion of the mixed settlements is influenced by the coastal fashion insofar as clothes tend to be very colourful, at the least for wealthier individuals. Lower class people still tend towards the more practical and cheaper light beige worn in the desert. Clothing. even for more well to do individuals tends to be more loosely cut than in coastal cities, with many also favouring pants over robes in keeping with the desert style. Many also still keep the traditional belts and often the meaning of their colours, though in most cases they are not made for usability but rather style. The veils and often headwraps to go along with them have also stayed as staples of clothing in the desert cities, but as with many of the other things they have been adapted more as accessories of style, with them often being worn in colours matching with the outfit.
+
+The gemnails as symbols for nobility have also taken in desert settlements, with it being essential to being recognized for ones status, especially when interacting with the coastal cities. The same goes for merchants, where on the coast the metal nails are an important piece to showcase ones wealth and influence, though individuals trading into the desert often use removable metal nails rather than getting them magically replaced. Metal nails tend to get uncomfortably hot in the harsh sun of the [[Brilliant Waste]] quickly, which is why most people do not wear them on the regular, with the few individuals needing to display their status using press-on-nails or nail rings when necessary. In the common populace though, metal nails are often quite frowned upon and seen as ostentation.
 
 ## Economy
 

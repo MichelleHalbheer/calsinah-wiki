@@ -65,7 +65,7 @@ The [[Nebaron Academy of Sorcery]] serves as a second important pillar of Nebaro
 
 ## Organizations
 
-- [[Konturei des runden Mondes Goram &amp; ko. KG]]
+- [[Konturei des runden Mondes Goram & ko. KG]]
 - [[Nebaron Academy of Sorcery]]
 - [[Nebaron Temple of Virellaihn]]
 - [[House Yeselljn]]
@@ -97,14 +97,14 @@ After [[Limihn]] fell and [[The Age of Darkness]] ensued the Luminarch's family 
 
 #### Blazon
 
-&gt; **Escutcheon**:
-&gt; Within a vesica shield, per fess wavy Purpure and Vert, overall the Archmage’s Tower Argent, in chief an estoile of eight points of the last.
-&gt; **Coronet**:
-&gt; Ensigned with an elven coronet of interlaced filigree Argent, jewelled Purpure and crested with a crescent moon of the first.
-&gt; **Supporters**:
-&gt; On either side a hippocampus rampant respectant Argent.
-&gt; **Motto**:
-&gt; Upon an escroll below the shield, in Espruar script Sable, the motto: “Kala va falmala ar sairina” (Light from the waves and the arcane).
+> **Escutcheon**:
+> Within a vesica shield, per fess wavy Purpure and Vert, overall the Archmage’s Tower Argent, in chief an estoile of eight points of the last.
+> **Coronet**:
+> Ensigned with an elven coronet of interlaced filigree Argent, jewelled Purpure and crested with a crescent moon of the first.
+> **Supporters**:
+> On either side a hippocampus rampant respectant Argent.
+> **Motto**:
+> Upon an escroll below the shield, in Espruar script Sable, the motto: “Kala va falmala ar sairina” (Light from the waves and the arcane).
 
 ## Session Appearances
 

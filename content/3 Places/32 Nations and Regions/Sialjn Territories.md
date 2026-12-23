@@ -15,9 +15,10 @@ organizations: []
 tags:
   - region
 date-created: 2026-11-16T09:54
-date-updated: 2026-12-11T14:14
-cover: "[[Map_Sialjn_parchment.jpg]]"
+date-updated: 2026-12-21T11:55
 ---
+
+![[Map_Sialjn_parchment.jpg|banner]]
 
 # Sialjn Territories
 
@@ -26,6 +27,8 @@ cover: "[[Map_Sialjn_parchment.jpg]]"
 The Sialjn territories are the part of the [[Fahliun]] Union that formerly was ruled by the elves as the [[Regency of Sialjn]]. The territory has kept most of it's ruling structure from beforthe union, except for their submission to the rule of the [[Triumvirate of Fahliun]] and the [[Prime of Fahliun]] by extension.
 
 ## Geography
+
+![[Sialjn_Map.base]]
 
 ## Settlements
 

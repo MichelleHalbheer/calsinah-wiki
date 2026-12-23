@@ -21,7 +21,7 @@ The Thunderpeak Mountains are also home to Mount Aossiin, on top of which the ri
 
 ## Geography
 
-## Flora &amp; Fauna
+## Flora & Fauna
 
 ## Inhabitants
 
