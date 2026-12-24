@@ -1,7 +1,7 @@
 ---
 publish: true
 date-created: 2026-12-22T21:42
-date-updated: 2026-12-23T21:44
+date-updated: 2026-12-24T13:59
 ---
 
 # Introductory Oneshot Information
@@ -14,15 +14,17 @@ I have summarized the most important things to do for you. Please complete all s
 
 - [ ] Read the information on Safety Tools and fill out the questionnaire you were sent.
 - [ ] Read the rest of this document carefully.
-- [ ] Send me a PM with what class and species you would like to play.
+- [ ] Send me a PM with what class and species you would like to play and, if applicable, any vibes or story ideas for your character.
 - [ ] Create a D&D Beyond account or tell me you are not yet willing to do so.
   - [ ] Join the D&D Beyond Campaign by clicking on the following link and claiming your character https://www.dndbeyond.com/campaigns/join/83804982547028101
 
 Please always feel free to contact me with any questions you might have.
 
-## Safety Tools
+## Safety Tools and Individual Needs
 
 Please be sure to read through the [[Safety Tools]] document carefully before the session and fill out the questionnaire you were sent as soon as possible so I can prepare the session accordingly. I expect you to be familiar with the [[Safety Tools]] and respect them at all times.
+
+If there are any other individual needs such as more frequent breaks due to ADHD, strong allergies, issues with hearing sight or any other needs that are important for me to know in advance please indicate so in the appropriate question of the questionnaire.
 
 For this campaign the questionnaire can be found at [Lines and Veils Questionnaire Intro Oneshot 24.01.2027](https://forms.cloud.microsoft/e/aJda8g2qYs)
 
@@ -34,7 +36,7 @@ D&D provides a framework of rules to enable your heroic journey through a fantas
 
 ### D&D Characters and Character Sheets
 
-In Dungeons and Dragons your characters capabilities - on a broad level - are characterized by it's class. You will find a short introduction to all the basic classes later in this document. On top of that your character has a species, which includes all manner of traditional fantasy races. You have a plethora of other options to customize your character which I am glad to go into detail with you individually if you are interested. We will also go into further detail on this on Session 0 of a future campaign so you can fully customize the character you are going to be playing for a long time. For now, however I will take most of this off your plate to make starting a little easier.
+In Dungeons and Dragons your characters capabilities - on a broad level - are characterized by its class. You will find a short introduction to all the basic classes later in this document. On top of that your character has a species, which includes all manner of traditional fantasy races. You have a plethora of other options to customize your character which I am glad to go into detail with you individually if you are interested. We will also go into further detail on this on Session 0 of a future campaign so you can fully customize the character you are going to be playing for a long time. For now, however I will take most of this off your plate to make starting a little easier.
 
 Your characters physical and mental prowess are represented by so-called ability scores:
 
@@ -46,7 +48,7 @@ Your characters physical and mental prowess are represented by so-called ability
 - Charisma: Confidence, poise, and charm. How charming is your character. This might be used for intimidating a guard, lying to someone or haggling with a shopkeeper.
   These stats are the backbone of your character. Each class has one or two main scores, that are most relevant to their skills. Constitution is generally highly important for all characters for survivability and should always be the next stat to focus after your main one. Dexterity is also usually relevant since it comes up often in play. Note that a score of 10 means the average person.
 
-All of this is and everything else you need to play your character is documented on a so called character sheet. Whenever you look at your first character, this is likely what you will see and I am aware that it can be quite overwhelming. Do not worry, I will explain everything on your character sheet in more detail in person before the session and as we play.
+All of this and everything else you need to play your character is documented on a so called character sheet. Whenever you look at your first character, this is likely what you will see and I am aware that it can be quite overwhelming. Do not worry, I will explain everything on your character sheet in more detail in person before the session and as we play.
 
 ### A note on Dice and Dice notations
 
@@ -65,16 +67,27 @@ You do not need to bring your own dice, I will provide anything you need for our
 
 ## Game Style and Goals
 
-The primary goal of D&D is to tell a story jointly as a group. There is no winning or loosing within players at the table. We either win together by all having fun or we all loose. While in a long form campaign you absolutely are free to do whatever you - meaning you as a party - want, in a Oneshot you are expected to follow the story line somewhat closely so we can finish the session in a timely manner. That does not mean you are not allowed to have creative or round about ideas, but if the quest you are offered sends you to a specific place please do not got the other way just because you can. I prepare sessions for you to play because I have fun doing it but I am not your enemy or your adversary. Work with me and not against me - but obviously work against whatever evil forces I might have cooked up for you.
+The primary goal of D&D is to tell a story jointly as a group. There is no winning or loosing between players at the table. We either win together by all having fun or we all loose. While in a long form campaign you absolutely are free to do whatever you - meaning you as a party - want, in a Oneshot you are expected to follow the story line somewhat closely so we can finish the session in a timely manner. That does not mean you are not allowed to have creative or round about ideas, but if the quest you are offered sends you to a specific place please do not go the other way just because you can. I prepare sessions for you to play because I have fun doing it but I am not your enemy or your adversary. Work with me and not against me - but obviously work against whatever evil forces I might have cooked up for you.
 
 I tend to play mostly story-driven heroic campaigns in a high fantasy setting, which means my primary goal, apart from everyone having fun, is telling a cool and memorable story together. That also means I tend to let a lot of things slide if I think it serves the story.
+
+## The Oneshot
+
+We will be playing a short quest set in the [[Brilliant Waste]], the desert that dominates [[Birs kolk Jshorn]] wher, baring any major changes, we will also be playing our campaign. You will be askes to gather an important item for a lone druid.
+
+We will be using level 3 characters, since that is where D&D really starts becoming really fun.
+
+Possible triggers include:
+
+- Violence
+- Harm to animals
 
 ## Character Creation
 
 Your character has a whole host of customization options. Importantly, at my table flavour is free. Your character can be almost anything you want them to be and we adapt what is given by the rules accordingly. You will get a lot more information on this once you decide to join a campaign.
-The most important choices for character creation before the Introductory Oneshot are Class and Species. If you do not ask me specifically to create your own character from scratch or to do character creation with you I will create a solid character based on your choices and send it to you as soon as possible. Please PM me with what class you would like to play for the Oneshot. This can either be what speaks to you in the moment, what you have always wanted to try or what you would like to test before commiting for a long term campaign. For the campaign you will also have access to a lot more options of species.
+The most important choices for character creation before the Introductory Oneshot are Class and Species. If you do not ask me specifically to create your own character from scratch or to do character creation with you I will create a solid character based on your choices and send it to you as soon as possible. Please PM me with what class and species you would like to play for the Oneshot. This can either be what speaks to you in the moment, what you have always wanted to try or what you would like to test before committing for a long term campaign. For the campaign you will also have access to a lot more options of species. If you also have an idea for what vibe you would like your character to have or what their story is it helps me create a more appropriate character for you.
 
-What I would like you to do in any case is think of an appropriate name for your character. If you are struggling with this and need inspiration there are several options for coming up with them. One option is hitting 3 to 6 random characters on your keyboard and then filling in some characters (vowels usually) to make the name pronounceable. Another option is drawing inspiration from pop culture or your favorite book. Otherwise I suggest using [Roll for Fantasy](https://rollforfantasy.com/), where you can randomly generate names that feel like your characters species and then modify it if you want to.
+What I would like you to do in any case is think of an appropriate name for your character. If you are struggling with this and need inspiration there are several options for coming up with them. One option is hitting 3 to 6 random characters on your keyboard and then filling in some characters (vowels usually) to make the name pronounceable. Another option is drawing inspiration from pop culture or your favourite book. Otherwise I suggest using [Roll for Fantasy](https://rollforfantasy.com/), where you can randomly generate names that feel like your characters species and then modify it if you want to.
 
 **Important:** We will be playing through [D&D Beyond](www.dndbeyond.com), an online services for managing your characters and generally (almost) all things D&D. This requires you to create an account. If you do not wish to create an account before the Oneshot let me know and you can have your character sheet on paper, though I highly recommend using D&D Beyond. For the campaign having an account on D&D Beyond will be a requirement. Please create your D&D Beyond Account a week ahead of the session at the latest to ensure a smooth experience for everyone on game day.
 Once you have created you account please join the campaign on D&D Beyond by clicking on the following link: https://www.dndbeyond.com/campaigns/join/83804982547028101 You will be prompted to choose a character to join with. I have created an unassigned character for each of you. You can edit your character yourself if you want to create your own or you can leave it as is and I will build the suggestion into it for you.
@@ -104,7 +117,7 @@ An example would be Jaskier from the Witcher.
 #### Cleric
 
 _Difficulty:_ 4/5
-Clerics are magically potent champions of their god who draws their power directly from them. You can heal wounds, protect your allies and call down holy magic on your enemies.
+Clerics are magically potent champions of their god who draw their power directly from them. You can heal wounds, protect your allies and call down holy magic on your enemies.
 Importantly, D&D Deities have nothing to do with real world religion but are much more tangible.
 I couldn't really come up with a good example for Clerics from pop culture (sorry...). Clerics are cool though.
 

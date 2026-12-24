@@ -1,7 +1,7 @@
 ---
 publish: true
 date-created: 2026-12-22T21:45
-date-updated: 2026-12-23T21:34
+date-updated: 2026-12-24T13:54
 ---
 
 # Safety Tools
@@ -14,7 +14,7 @@ Before joining a new game at my table you are to fill out a questionnaire of pos
 
 - **Line**: A line is a hard limit. It represents a topic that you do not want covered at the table under any circumstances, be it due to trauma, phobia or any other reason.
 - **Veil**: A veil is a soft limit. You do not want the topic covered explicitly at the table but are fine to be mentioned in passing or take place as a "fade-to-black" moment where you are aware it is happening but it is not described.
-- **Ask**: You might not be comfortable with every aspect of this topic and would like me to ask you in the moment if it is ok to cover the topic. In any case this can be answered with a simple yes or no, never any justification or explanation.
+- **Ask**: You might not be comfortable with every aspect of this topic and would like me to ask you in the moment if it is ok to cover the topic. In any case this can be answered with a simple yes or no, never any justification or explanation. If you do not feel comfortable with other players knowing about this I will inquire privately or ask the whole table in a way where anyone can simply decline. In this case silence would always be interpreted as a no.
 - **Fine**: You are fine with this topic being covered at the table explicitly or possibly being roleplayed.
   There is no need to justify yourself for selecting any of the options or explain to me why if you do not feel comfortable. If you feel comfortable it helps me to know if there are specific parts of a topic that are particularly sensitive but you are not required to share anything.
 
@@ -31,3 +31,8 @@ At my table sexual violence is never explicitly described, but it might be hinte
 The X-Card is a supporting tool to go alongside [[Safety Tools#Lines and Veils|Lines and Veils]]. If at any point a topic or scene makes you feel uncomfortable or is triggering to you you can use an X-Card. This is an immediate stop signal, no questions asked. Whenever any player - or even myself as the DM - uses an X-Card we stop a scene immediately. Whenever you have had a chance to regulate yourself if necessary we can discuss if we can move the scene forward with a fade to black or if we retcon it entirely and move on in a different direction.
 
 At my table this is usually a metaphorical card, where I use a loud and clear "Stop!" instead of a physical card but if you feel more comfortable having a physical indicator rather than having to speak in a stressful situation I am happy to introduce a card or a gesture instead. This can also be privately agreed with me if you do not feel comfortable with the other players knowing about possibly traumatic topics of yours.
+
+## Breaks and Check-Ins
+
+If at any point you need to step away from the table to regulate yourself you are always free to do so without explanation. In such a case I will usually put your character into a sort of stasis, where they cannot be targeted but also do not act unless we agreed otherwise beforehand, in which case I can also temporarily take over playing your character (i.e. in a fight). They will just move along with the party. You are also always free to approach me after the session or message me privately if something I said or did did not sit right with you or possibly triggered you. I encourage you to do so.
+If you need to step away for a phone call or to use the toilet, however, I prefer you informing me quickly or ask for a break.
